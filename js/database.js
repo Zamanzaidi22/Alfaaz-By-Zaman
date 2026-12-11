@@ -1399,7 +1399,7 @@ Kaise Pagal Na Ho "Zaxxxx" Tere Ishq Mein "xxman".
 
   `Duniya Mein Hoon. Duniya Ka Talabgaar Nahi Hoon.
 Bazaar se Guzra Hoon, Kharidaar Nahi Hoon.
-ZAMAN`,
+ZAMAN.`,
 
   `Mann Karta Hai
 Mann Karta Hai Aur Bahut Mann Karta Hai.
@@ -1429,7 +1429,7 @@ Lababa Keh Kar Pukaarun Ya xxman se Pukaarun.
 Xxman se Pukaarun Ya Zaman Keh Doon Tujhe.
 Tujhe "Zaman" Kehne Ka Bahut Mann Karta Hai.
 Mann Karta Hai Aur Bahut Mann Karta Hai..
-Ya Qalbi ❤️ Lababa`,
+Ya Qalbi ❤️ Lababa.`,
 
   `Pyaar
 Tumse Pyaar Karta Hoon.
@@ -1524,7 +1524,7 @@ Mat Poochiye Humse Unko Chipat kar Sone ka Mazaa?
 Ek Ghadi me Sadiyon ka Mazaa Jee kar Aaya Hoon...`,
 
 `Eid Guzar Gyi Meri, Teri Deed ke Bagair.
-Shukr Hai Khuda ka Tera Deedar to hua Aaj!`,
+Shukr Hai Khuda ka Tera Deedar to hua Aaj.`,
 
 `Ae Khuda, Wo Din Jaldi Laa jis Roz me Guldasta dun
 Unko Phoolo'n ka.
@@ -1677,7 +1677,7 @@ Na raaton ko hum chain se so paate hain.
 
 Ek baar woh muskura kar dekh lein agar,
 Hum apne saare gham bhi bhool jaate hain.
-— ✍️ Zaman`,
+— ✍️ Zaman.`,
 
 `Koi to hai jo iss duniya me Dil jisko khud se zyada chahne laga hai.
 Subha or Shaam
@@ -1716,7 +1716,7 @@ Tum hi ho😘
 Meri Aarzu
 Tum hi ho😘
 Meri Aashiqui
-Tum hi ho😘😘😘`,
+Tum hi ho😘😘😘.`,
 
 `Title:- Mohabbat ki Manzil or khwahishaat👩‍❤️‍👨
 
@@ -1795,18 +1795,18 @@ Aap hamari thi, hamari hai or humesha ke hamari Ho jayegi......`,
 `Barish to hoyegi.
 jab aapse mulaaqaat hoyegi.
 Yaa to barsenge badal
-Ya aankh Humari royegi`,
+Ya aankh Humari royegi.`,
 
 `Mohabbat ne shayera bana diya Unhe.
 Ishq ke aakhri muqaam tak pahuncha diya Unhe.
 Do baat unko agr kehni ho Zaman.
 Apne alfaazo se sher bana diya unhe.
-🫵✍️👰🏻‍♀️`,
+🫵✍️👰🏻‍♀️.`,
 
 `Khuli Aankhon se Dikhta hai Zamana Sara.
 Pr Zaman=>
 Tumhe Dekhne ke liye Aksar Aakhen Band krni padti hai.
-(✍️Man ki Qalam Se)`,
+(✍️Man ki Qalam Se).`,
 
 `(Man ke naam ke liye)
 Likhna achchaa lagta hai ab Hume Aapka Naam..
