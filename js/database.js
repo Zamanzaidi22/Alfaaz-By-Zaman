@@ -1652,7 +1652,172 @@ Mureed ho Jaoge Unke Unse Kuch der Guftugu krke.
 Hum to Umr Bhar ke Qaidi Bann Chuke hai Unse Mohabbat Krke.
 
 'Zaman' Mohabbat ki Dastaan yahin Tamam Nahi Hoti.
-Wo Humari Subha hai Jinke Bina Humari Shaam Nahi Hoti.....`
+Wo Humari Subha hai Jinke Bina Humari Shaam Nahi Hoti.....`,
+
+`Tera mera saath ho
+Bahutsaari baat ho
+Teri aankho me khooya rahun
+Mere haath me tera haath ho.
+
+Ye zameen o aasmaan gawaaahi den
+Har jagah tere mere qissey sunayi den
+Log puchen zaman kon hai.
+Unko hum humesha ek saath dikhaayi den.`,
+
+`Title:- Meri Khamoshi
+
+Mujh par ghamon ke baadal chhaa jaate hain,
+Aankhon mein khud-ba-khud Aansu aa jaate hain.
+
+Jab woh humse naraaz ho jaate hain,
+Hum khud ki nazron mein bhi tanha ho jaate hain.
+
+Na dil kisi kaam mein lagta hai,
+Na raaton ko hum chain se so paate hain.
+
+Ek baar woh muskura kar dekh lein agar,
+Hum apne saare gham bhi bhool jaate hain.
+— ✍️ Zaman`,
+
+`Koi to hai jo iss duniya me Dil jisko khud se zyada chahne laga hai.
+Subha or Shaam
+Bs usko hi dekhne me laga rehta hun mai.
+
+Koi to hai jo mere dil pr Raaj krne laga hai.
+Har waqt Har pal
+Bs uske hi khayaalo me khoya rehta hun mai.
+
+Koi to hai Jo meri paglo wali baaton pr hasne laga hai.
+Har minute har ghante
+Bs usko hi hasane me laga rehta hun mai.
+
+Koi to hai jo chupke se mere kaano me kuch kehne laga hai.
+Har simpt har jagah
+Bs usko dhoondne me hi laga rehta hun mai.
+
+Koi to hai jo mujhe mera Humsafar lagne laga hai.
+Har Dua har Sajde me
+Bs usko hi maangne me laga rehta hun mai.
+
+Or haaan ye nhi ke wo mujhe pyaar nhi krti.
+Kart hai bahut krti h par izhaar nhi krti.
+Uski aankhein sab kuch keh jaati hain khamoshi se,
+Bas labon se kabhi apni mohabbat ka iqraar nahi krti.
+
+Wo kon hai?
+Wo bs tum hi ho
+Tum hi ho😘
+Meri Jaan
+Tum hi ho😘
+Meri Zindagi
+Tum hi ho😘
+Meri khushi
+Tum hi ho😘
+Meri Aarzu
+Tum hi ho😘
+Meri Aashiqui
+Tum hi ho😘😘😘`,
+
+`Title:- Mohabbat ki Manzil or khwahishaat👩‍❤️‍👨
+
+1. Humari Mohabbat apni Manzil tak pahunch jayegi uss Din.
+Jab Aapke Baba ki haan ki aawaaz humare kaano me Gunjengi jis Din.
+
+2. Khushiyo'n se Aankhen bhi humari Namm ho jayegi.
+Jab Humari Shaadi ki Tarikh teh ho jayegi.
+
+3. Dil me Ghantiyo ka Selaab aa jayega.
+Jab aapka mere Ghar Laal Khat aa jayega.
+
+5. Jhooom uthegaa Mann Or Dil Naachega.
+Jese hi Din Mandhe ka kareeb aa jayega.
+
+6. Mohabbat ke Haseen Nagme Gun-gunayen jayenge.
+Jab aapke Mere Naam ki Mehndi lagayenge.
+
+7. Shadi se pehle ek haldi ki Rasm bhi to hogi.
+Aap Peeley libaas me surajmukhi ki tarah saji hogi.
+
+8. Rafta Rafta din mandhe ka aajayega.
+Wo ek din tumse milna ka Hume bahut satayega.
+
+9. Khushiyon ka samaa or bhi suhana ho jayega.
+Jab nanihaaliyo se double double bhaat liya jayega.
+
+10. Tumhari yaadon ke sahare mujhe ek or raat kaatni hogi.
+Khushi iss baat ki kal humari Mohabbat mukammal Hogi.
+
+11. Mohabbat aapne Aakhri marhale tak pahunch jaayegi.
+Jab meri baraat aapki dehleej pr aajayegi.
+
+12. Pyaar ke Kuch waade yahan nibhaane honge.
+Nikah ke asl ahkaam logo ko batane honge.
+
+13. Humne Jo teh kr rakhe hai apne nikah ke Usoool.
+Khuda humse raazi ho kr hume kr lega qabool.
+
+14. Safed lehnge me Dulhan banaya jaayega Tumko.
+Fir nikah ke liye mere saamne bithaaya jayega tumko.
+
+15. Meri khushiyon ka thikhaana uss din nhi rehne wala.
+Tumhari dost bhi bolengi chalen dekhen to kon hai 'Aiman' wala.
+
+16. Qabool h Qabool h Qabool h bol dunga Mai to ek Dum.
+Aap bhi thodi jaldi karna meri jaan Meri Hum Dum.
+
+17. Mere kuch Aziz mujhe nikah ki mubarak-baad denge.
+Fir hum dono mil kr logo ko kuch surprise denge.
+
+18. Tumko car ki front seat pr bithaa kr lana hai.
+Nikah ke baad sidhe hume Dargah Hazrat Abbas a.s jaana hai.
+
+19. Shukr e khuda Hume kuch iss tarha adaa Krna hai.
+Sabse pehla Safar hume makkah ka krna hai.
+
+20. Meri biwi bann kr aap mere ghar jab aayengi.
+Khushiyon ke chiraag apne haato se jalayengi.
+
+21. Kuch faaltu dunyawi rasme hume firse krni hogi.
+Doodh ke bartan me ek angoothi dhundni hogi..
+
+22. Fir yun hoyega sab apne apne ghar ko chalen jayenge.
+Bs fir aap or mai hi us kamre me reh jayenge.
+
+23. Pehli baar aapke muh se ghunghat uthaayenge.
+Fir aapko dekhte hi bs dekhte reh jayenge.
+
+24. Or haan aapko Muh dikhaayi ka tohfa bhi to dena hai.
+Wo surprise hai aapke liye filhaal hume bs itna kehna hai.
+
+25. 'Zaman' Iss tarha mohabbat apni manzil paa jayegi.
+Aap hamari thi, hamari hai or humesha ke hamari Ho jayegi......`,
+
+`Barish to hoyegi.
+jab aapse mulaaqaat hoyegi.
+Yaa to barsenge badal
+Ya aankh Humari royegi`,
+
+`Mohabbat ne shayera bana diya Unhe.
+Ishq ke aakhri muqaam tak pahuncha diya Unhe.
+Do baat unko agr kehni ho Zaman.
+Apne alfaazo se sher bana diya unhe.
+🫵✍️👰🏻‍♀️`,
+
+`Khuli Aankhon se Dikhta hai Zamana Sara.
+Pr Zaman=>
+Tumhe Dekhne ke liye Aksar Aakhen Band krni padti hai.
+(✍️Man ki Qalam Se)`,
+
+`(Man ke naam ke liye)
+Likhna achchaa lagta hai ab Hume Aapka Naam..
+Zabaan se adaaa krke touheen e Mohabbat lagti hai....`,
+
+`Mai Agar Kabhi Shayar Hoti.
+To tera Sehra Kehti.
+Chand ko Chand na kehti.
+Tera Chehra kehti.
+One & Only For U Mine Chand...
+(✍️Man ki Qalam se)`
 
 ],
 };
