@@ -1817,7 +1817,7 @@ To tera Sehra Kehti.
 Chand ko Chand na kehti.
 Tera Chehra kehti.
 One & Only For U Mine Chand...
-(✍️Man ki Qalam se)`
+(✍️Man ki Qalam se).`
 
 ],
 };
