@@ -195,7 +195,192 @@ jise soch kar chehre par muskurahat aa jaati hai.`,
 ab khud se pehle tumhari fikr hoti hai.`,
 
 `Duniya me chehre hazaar dekhe,
-magar dil ne apna sirf tumhe maana.`
+magar dil ne apna sirf tumhe maana.`,
+
+`Teri muskurahat se subah meri roshan hoti hai,
+Teri ek baat se shaam suhaani hoti hai,
+Na jaane kaisa rishta hai tere mere darmiyaan,
+Tujhse baat na ho toh har khushi adhoori hoti hai.`,
+
+`Tere naam se shuru meri har dua hoti hai,
+Teri yaadon mein hi har shaam jawaan hoti hai,
+Log poochte hain wajah meri muskurahat ki,
+Unhe kya pata, tu hi meri wajah hoti hai.`,
+
+`Tera haath mere haath mein rahe,
+Bas itni si khwahish har raat mein rahe,
+Na chaand ki zid, na sitaaron ki talab,
+Tu mere saath ho toh har manzil paas rahe.`,
+
+`Teri aankhon mein ek alag jahaan dekha hai,
+Jahan maine apna har armaan dekha hai,
+Duniya ki bheed mein bahut chehre mile,
+Magar sukoon sirf tere paas dekha hai.`,
+
+`Kabhi fursat mile toh mere dil ko padhna,
+Har panne par tera hi naam milega,
+Jo baat zubaan se keh nahi paata,
+Woh har ehsaas mein tera paighaam milega.`,
+
+`Tujhe dekh kar waqt thehar sa jaata hai,
+Dil khud se hi kuch kehne lag jaata hai,
+Teri saadgi ka asar kuch aisa hai,
+Har baar dil tujhi par aa jaata hai.`,
+
+`Na chaand maanga, na sitaaron ki farmaish ki,
+Bas tere saath ki ek chhoti si khwahish ki,
+Agar umr bhar ka safar naseeb ho tera,
+Toh maine har dua mein isi ki guzarish ki.`,
+
+`Tere saath chai ki woh shaam chahiye,
+Bina wajah ki baaton ka paighaam chahiye,
+Na mehfilon ki zarurat, na shor ka sukoon,
+Mujhe bas tera saath subah-o-shaam chahiye.`,
+
+`Teri khamoshi bhi mujhe samajh aati hai,
+Teri nazar har baat keh jaati hai,
+Mohabbat shayad isi ko kehte hain,
+Jab doori mein bhi qurbat nazar aati hai.`,
+
+`Tere hone se ghar ghar sa lagta hai,
+Har aam din bhi khaas sa lagta hai,
+Pehle zindagi bas guzarti thi meri,
+Ab har lamha tere naam sa lagta hai.`,
+
+`Meri kitaab ka sabse haseen safha ho tum,
+Meri adhuri dua ka jawaab ho tum,
+Main lafzon mein kya bayaan karun tumhe,
+Mere har khoobsurat khwaab ka khwaab ho tum.`,
+
+`Teri hansi mein meri khushi basi rahe,
+Teri aankhon mein koi nami na rahe,
+Main har mushkil mein tera saath nibhaun,
+Tere dil mein kabhi tanhaayi na rahe.`,
+
+`Tujhse milkar khud se mulaqat hui,
+Dil ko jaise nayi si saugaat hui,
+Pehle har cheez mein kami lagti thi,
+Tere aane se zindagi mukammal hui.`,
+
+`Tere saath chalun toh raaste haseen lagte hain,
+Tere bina apne bhi kuch ajnabi lagte hain,
+Yeh kaisa rang chadha hai teri mohabbat ka,
+Ab toh khwaab bhi tere kareeb lagte hain.`,
+
+`Teri pasand ko apni pasand bana lenge,
+Tere har khwaab ko apna armaan bana lenge,
+Zaroori nahi har baat par hum ek hon,
+Mohabbat se har ikhtilaaf mita lenge.`,
+
+`Kabhi baarish ho aur tu mere paas ho,
+Haathon mein chai aur labon par ehsaas ho,
+Kuch baatein hon jo khatam hi na hon,
+Aur har lamha bas tere saath ho.`,
+
+`Teri zulfon se guzarti hawa achhi lagti hai,
+Teri aankhon ki har ada achhi lagti hai,
+Log poochte hain kya pasand hai mujhe,
+Mujhe toh teri har chhoti baat achhi lagti hai.`,
+
+`Main tujhe paane ki zid nahi karta,
+Teri khushi se kabhi samjhauta nahi karta,
+Mohabbat mein haq se pehle ehtram rakhta hoon,
+Tere dil par kabhi apna bojh nahi rakhta hoon.`,
+
+`Tere saath har mausam suhaana lage,
+Har raasta apna thikaana lage,
+Tu muskura de toh yun mehsoos ho,
+Jaise rab ka koi tohfa nazar aane lage.`,
+
+`Meri subah ka pehla khayaal ho tum,
+Meri shaam ka aakhri sawaal ho tum,
+Main duniya se kya maangunga aur,
+Mere dil ka sabse haseen kamaal ho tum.`,
+
+`Teri awaaz mein ek nasha sa rehta hai,
+Dil har baar use sunne ko kehta hai,
+Kuch toh baat hai tere lehje mein,
+Jo mera har gham bhula deta hai.`,
+
+`Tere saath budhaapa bhi manzoor hai,
+Tere saath har imtihaan manzoor hai,
+Bas itna sa waada kar dena mujhse,
+Tera saath ho toh har anjaam manzoor hai.`,
+
+`Teri aankhon mein jab apna aks dekhta hoon,
+Main khud ko pehle se behtar dekhta hoon,
+Tu sirf meri mohabbat hi nahi,
+Main tujhmein apna mustaqbil dekhta hoon.`,
+
+`Har roz tujhe naya sa chahunga,
+Har mausam mein tera saath nibhaunga,
+Mohabbat ko aadat nahi, ibaadat bana kar,
+Tujhe izzat ke saath dil mein basaunga.`,
+
+`Teri narazgi bhi mujhe apni lagti hai,
+Teri har baat dil ke kareeb lagti hai,
+Tu chahe kuch der khafa hi rehna,
+Teri wapsi ki umeed bhi haseen lagti hai.`,
+
+`Tere saath khamosh baithna bhi achha hai,
+Bina kahe tujhe samajhna bhi achha hai,
+Mohabbat har baar izhaar nahi maangti,
+Kabhi bas paas rehna bhi achha hai.`,
+
+`Meri har kahani ka kirdaar ho tum,
+Meri har dua ka izhaar ho tum,
+Main jitna bhi likhun tere baare mein,
+Mere lafzon se hamesha paar ho tum.`,
+
+`Teri khushi mein apni khushi dhoondhta hoon,
+Tere gham mein tera saathi banta hoon,
+Mohabbat sirf paane ka naam nahi,
+Main tujhe har haal mein muskurata dekhna chahta hoon.`,
+
+`Tere saath safar ka iraada hai,
+Har mod par tera hi sahaara hai,
+Manzil chahe jitni bhi door ho,
+Mujhe tere saath chalna gawaara hai.`,
+
+`Tujhe dekha toh ek khayaal aaya,
+Dil ko jaise apna sawaal aaya,
+Kya isi ko mohabbat kehte hain,
+Jab har jawab mein tera naam aaya.`,
+
+`Teri chhoti si fikr bhi khaas lagti hai,
+Teri ek muskaan mere paas lagti hai,
+Duniya chahe kitni bhi khoobsurat ho,
+Tere saath har cheez be-misaal lagti hai.`,
+
+`Na har roz tohfe chahiye, na mehngi mulaqatein,
+Bas kabhi saath baith kar karna dil ki baatein,
+Teri aankhon mein apna kal dekh sakun,
+Mujhe itni si chahiye mohabbat ki saugaatein.`,
+
+`Tere saath har lamha sambhaal kar rakhunga,
+Teri har muskaan dil mein utaar kar rakhunga,
+Agar kabhi waqt humse doori maange,
+Main yaadon mein tera ehsaas zinda rakhunga.`,
+
+`Teri aankhon ka kajal bhi kahani kehta hai,
+Tera chup rehna bhi kuch bayaani kehta hai,
+Main samajh jaata hoon tere dil ka haal,
+Jab tera chehra meri taraf dekhta hai.`,
+
+`Tu mile toh har dua ka asar lage,
+Tera saath har khushi se badhkar lage,
+Main duniya ki nazron se kya dekhoon,
+Tu meri nazron mein poora jahaan lage.`,
+
+`Mohabbat ko hum shor nahi banayenge,
+Har baat ko duniya ko nahi batayenge,
+Tera mera rishta itna khoobsurat rahe,
+Hum ise roz apne amal se nibhayenge.`,
+
+`Agar kabhi mujhse poochho kya chahiye,
+Toh jawab mein tera saath likh dunga,
+Duniya ki saari khwahishein ek taraf,
+Main apni har khushi tere naam likh dunga.`
   
 ],
 
@@ -388,7 +573,192 @@ teri yaadon ne mera saath diya.`,
 phir waqt badla aur hum yaad ban gaye.`,
 
 `Dil maanta hi nahi ke sab khatam ho gaya,
-warna haqeeqat to kab ki saamne aa chuki hai.`
+warna haqeeqat to kab ki saamne aa chuki hai.`,
+
+`Kuch dard aise hain jo bataye nahi jaate,
+Kuch aansu hain jo sabko dikhaye nahi jaate,
+Muskurana toh seekh liya hai duniya ke saamne,
+Magar kuch gham hain jo bhulaye nahi jaate.`,
+
+`Raat bhar chaand se teri baat karta raha,
+Apne dil ke har raaz ko bayaan karta raha,
+Subah hui toh samajh aaya mujhe,
+Main ek khamosh aasman se fariyaad karta raha.`,
+
+`Ab kisi se dil lagane ka hausla nahi hota,
+Har naye chehre par bharosa nahi hota,
+Ek baar toot kar dekha hai humne,
+Phir har zakhm ka ilaaj aasaan nahi hota.`,
+
+`Kuch log bichhad kar bhi dil se jaate nahi,
+Waqt guzarta hai magar woh bhulaaye nahi jaate,
+Hum badal lete hain apni zindagi ka raasta,
+Magar kuch mod kabhi peeche chhode nahi jaate.`,
+
+`Jis ghar mein kabhi hansi ki awaaz aati thi,
+Aaj wahan khamoshi raat bhar chhaati hai,
+Sab kuch toh wahi hai mere aas-paas,
+Bas ek kami har roz sataati hai.`,
+
+`Kisi ko kya khabar hum kis haal mein rehte hain,
+Bheed mein rehkar bhi kitne tanha rehte hain,
+Chehre par sukoon ka parda laga rakha hai,
+Andar se magar roz bikharte rehte hain.`,
+
+`Woh waqt bhi kitna haseen hua karta tha,
+Jab har lamha tera intezaar karta tha,
+Ab ghadi ki suiyon se kya shikayat karein,
+Waqt toh guzarta hai, dil wahi thehra karta hai.`,
+
+`Maine khud ko bahut samjhaya hai,
+Har purani yaad se bachaya hai,
+Magar jab bhi tanhaayi dastak deti hai,
+Dil ne tera hi naam dohraya hai.`,
+
+`Ab khwaabon mein bhi pehle jaisi baat nahi,
+Aankhon mein neend hai magar woh raat nahi,
+Sab poochte hain kyun khamosh rehte ho,
+Unhe kya bataayein, ab dil mein woh jazbaat nahi.`,
+
+`Jise apna samajh kar sab kuch diya tha,
+Usi ne humein ajnabi bana diya tha,
+Hum aaj bhi us mod par khade hain,
+Jahan usne alvida keh kar chhod diya tha.`,
+
+`Har kisi ko apna dard suna nahi sakte,
+Har zakhm duniya ko dikha nahi sakte,
+Kuch baatein dil mein hi dafan rehti hain,
+Jinhe chah kar bhi alfaaz bana nahi sakte.`,
+
+`Aaine mein chehra toh wahi nazar aata hai,
+Magar pehle jaisa insaan kahan mil paata hai,
+Zindagi ne kuch is tarah badla hai humein,
+Ab apna hi aks kabhi ajnabi lag jaata hai.`,
+
+`Tere jaane ke baad ek baat samajh aayi,
+Har apnapan hamesha ke liye nahi hota,
+Kuch rishte sirf yaadon tak reh jaate hain,
+Har milne wala humsafar nahi hota.`,
+
+`Kuch khat ab bhi kitaabon mein rakhe hain,
+Kuch khwaab aankhon ke hisaab mein rakhe hain,
+Socha tha kabhi fursat mein padh lenge,
+Magar humne dard ke panne chhupa rakhe hain.`,
+
+`Jab bhi khushiyon ka zikr hota hai,
+Dil mein ek purana manzar hota hai,
+Log samajhte hain sab theek hai ab,
+Magar andar kuch ab bhi be-asar hota hai.`,
+
+`Humne khamoshi ko apna libaas bana liya,
+Har dard ko seene ke paas chhupa liya,
+Jo poochta tha kabhi haal hamara,
+Usi sawaal ko humne dil se mita diya.`,
+
+`Woh tasveer ab bhi sambhaal kar rakhi hai,
+Jismein meri duniya muskuraati dikhti hai,
+Aaj bhi use dekh kar ruk jaata hoon,
+Kuch khushiyan bas tasveeron mein achhi lagti hain.`,
+
+`Tanhayi ka bhi ek alag andaaz hota hai,
+Har khamosh shakhs udaas nahi hota,
+Kabhi dil itna thak jaata hai duniya se,
+Ki kisi se milne ka bhi ehsaas nahi hota.`,
+
+`Jo baatein kabhi raat bhar hua karti thi,
+Aaj unki yaadein bhi kam hua karti hain,
+Kitna ajeeb hai na rishton ka safar,
+Kal jo zaroorat the, aaj kahani hua karte hain.`,
+
+`Maine waqt se bas itna sawaal kiya,
+Tune mujhse mera sukoon kyun chheen liya,
+Waqt ne bhi khamoshi se keh diya,
+Jise tumne apna maana, usne hi doori chun liya.`,
+
+`Ab kisi ke waade par yakeen nahi aata,
+Kisi ke jaane ka pehle jaisa gham nahi aata,
+Shayad dil ne dard se dosti kar li hai,
+Ab aansu bhi aankhon se har baar nahi aata.`,
+
+`Kuch raaste adhoore reh jaate hain,
+Kuch log dil mein poore reh jaate hain,
+Hum manzil tak pahunch bhi jaayein toh kya,
+Kuch safar umr bhar zaroori reh jaate hain.`,
+
+`Usne poocha kabhi yaad karte ho mujhe,
+Humne hans kar kaha, ab fursat kahan,
+Kaise batate use apni haqiqat,
+Har khaali lamhe mein bas wahi tha yahan.`,
+
+`Dil ko samjha kar har baar sula dete hain,
+Purane khwaabon ko chupke se mita dete hain,
+Magar kuch yaadein itni ziddi hoti hain,
+Aankh band karo toh saamne aa jaati hain.`,
+
+`Na shikayat rahi, na koi sawaal raha,
+Bas dil mein ek adhura sa khayaal raha,
+Jis shakhs ke liye sab kuch chhod diya,
+Uske paas hi hamare liye waqt na raha.`,
+
+`Kabhi apni khushi ka pata poochna humse,
+Hum bhi batayenge woh kahan kho gayi,
+Jis dil mein kabhi hazaar khwaab the,
+Aaj usmein bas ek khamoshi reh gayi.`,
+
+`Log kehte hain waqt har dard mita deta hai,
+Har bichhde hue ko bhula deta hai,
+Kaash koi unse meri yaad ka pata poochhe,
+Waqt guzarta hai, magar kuch dard reh jaata hai.`,
+
+`Har baar toot kar bhi sambhal jaate hain,
+Apne hi aansuon ko chhupa jaate hain,
+Duniya samajhti hai hum bahut mazboot hain,
+Hum bas apna dard kehna bhool jaate hain.`,
+
+`Ek kursi aaj bhi khaali si lagti hai,
+Ek shaam ab bhi sawaali si lagti hai,
+Sab kuch badal gaya hai ghar mein mere,
+Bas teri kami ab bhi puraani si lagti hai.`,
+
+`Kisi ko khone ka dard tab samajh aata hai,
+Jab har cheez mein uska zikr nazar aata hai,
+Woh saamne nahi hota phir bhi,
+Har guzarta lamha uski yaad dilaata hai.`,
+
+`Humne toh apni taraf se rishta nibhaya tha,
+Har mushkil mein uska saath nibhaya tha,
+Aakhir mein bas itna hi samajh aaya,
+Har kisi ne rishton ko dil se nahi apnaya tha.`,
+
+`Ab raaton se koi shikwa nahi karte,
+Khud se bhi zyada sawaal nahi karte,
+Jo chala gaya use jaane diya humne,
+Ab har yaad ko apna haal nahi karte.`,
+
+`Mere kamre ki khidki ab bhi khuli rehti hai,
+Hawa aati hai magar khushboo nahi rehti hai,
+Kabhi yahin baith kar khwaab sajaate the,
+Ab is jagah par bas khamoshi rehti hai.`,
+
+`Kuch faisle dil ke khilaaf karne pade,
+Kuch khwaab aankhon mein hi dafan karne pade,
+Zindagi ne jab raaste alag kar diye,
+Toh apne hi dil ko humse door karne pade.`,
+
+`Mujhe ab kisi se koi umeed nahi rahi,
+Kisi ke lautne ki zid nahi rahi,
+Bas ek dua hai dil ke kisi kone mein,
+Jo dard mila hai, woh kisi aur ko naseeb na ho kabhi.`,
+
+`Woh poora jahaan tha, ab ek yaad hai,
+Kabhi meri subah tha, ab ek raat hai,
+Main kaise kahun ki sab bhool gaya hoon,
+Kuch naam ab bhi dil ke bahut paas hain.`,
+
+`Ek din hum bhi in yaadon se nikal jayenge,
+Apne bikhre hue khwaabon ko samet paayenge,
+Abhi dard hai toh iska matlab ye nahi,
+Hum zindagi bhar yun hi udaas reh jayenge.`
 
 ],
 
@@ -583,8 +953,203 @@ jo har mod par chehra badalta raha.`,
 shayad kabhi apna maana hi nahi tha.`,
 
 `Bewafai ka dard tab samajh aaya,
-jab sach saamne tha aur dil yakeen nahi kar raha tha.`
+jab sach saamne tha aur dil yakeen nahi kar raha tha.`,
 
+`Jise apna samajh kar har raaz bataya tha,
+Usi ne ek din humein anjaan banaya tha,
+Hum toh aaj bhi uske lautne ki aas mein hain,
+Jisne jaate waqt mudkar bhi nahi dekha tha.`,
+
+`Teri mohabbat ka yakeen kuch is tarah kiya,
+Khud ko bhula kar tera har khwaab jiya,
+Tu kisi aur ka hokar bhi khush raha,
+Aur humne tere bina jeena seekh liya.`,
+
+`Woh kehta tha kabhi chhod kar nahi jaaunga,
+Har mushkil mein tera saath nibhaaunga,
+Waqt badla toh alfaaz bhi badal gaye,
+Ab woh kehta hai,
+main tumhe kaise samjhaaunga?`,
+
+`Teri yaadon ka bojh ab uthaya nahi jaata,
+Tera naam har kisi ko bataya nahi jaata,
+Log poochhte hain kyun udaas rehte ho,
+Ab har dard ka sabab bataya nahi jaata.`,
+
+`Humne toh mohabbat ko ibaadat samjha tha,
+Tere har waade ko apni kismat samjha tha,
+Tu toh bas waqt guzaarne aaya tha,
+Aur humne tujhe apni duniya samjha tha.`,
+
+`Kuch is tarah tune rishta khatam kiya,
+Jaise kabhi humse koi vaasta hi na tha,
+Hum toh teri ek muskurahat par jeete the,
+Tere liye shayad woh bhi kuch khaas na tha,
+Ab shikayat bhi karein toh kis haq se,
+Jab tere dil mein humara koi raasta hi na tha.`,
+
+`Teri bewafai ne ek sabaq sikha diya,
+Har muskurata chehra apna nahi hota,
+Jo kehte hain saath kabhi chhodenge nahi,
+Zaroori nahi unka waada sach hota.`,
+
+`Ab tere lautne ki tamanna nahi karte,
+Teri yaadon se bhi shikayat nahi karte,
+Jis dil ko tune tod kar chhod diya,
+Ab us dil mein kisi ki jagah nahi karte.`,
+
+`Teri khamoshi ne sab kuch bata diya,
+Jo kehna tha tune bina kahe suna diya,
+Hum samajhte rahe tu majboor hoga,
+Tune toh bas apna asli chehra dikha diya.`,
+
+`Woh meri mohabbat ka anjaam likh gaya,
+Mere hisse mein bas ek naam likh gaya,
+Main uski kahani ka hissa bhi na raha,
+Aur woh meri zindagi ke tamaam panne likh gaya.`,
+
+`Kabhi meri aankhon mein apna ghar dekhta tha,
+Mere bina jeena bhi mushkil kehta tha,
+Aaj kisi aur ke saath muskura raha hai,
+Shayad woh har kisi se yahi kehta tha.`,
+
+`Tujhse bichhad kar bhi tujhe bhula na sake,
+Dil ke kisi kone se tujhe mita na sake,
+Tu toh bade aaraam se aage badh gaya,
+Hum apne kadam tak aage badha na sake.`,
+
+`Mohabbat mein humne koi kami nahi rakhi,
+Tere liye aankhon mein nami nahi rakhi,
+Tune phir bhi kisi aur ko chun liya,
+Shayad humne apni qeemat hi nahi rakhi.`,
+
+`Ab tere waadon par bharosa nahi hota,
+Har apna chehra apna nahi hota,
+Dil ko samjha liya hai humne magar,
+Har zakhm ka ilaaj dawa nahi hota.`,
+
+`Teri tasveer se ab baatein nahi hoti,
+Raaton mein pehle jaisi mulaqaatein nahi hoti,
+Tu khush hai apni nayi duniya mein,
+Ab humari aankhon se barsaatein nahi hoti.`,
+
+`Ek din tujhe bhi meri kami mehsoos hogi,
+Meri khamoshi mein chhupi nami mehsoos hogi,
+Jab koi tere waadon ko tod kar jaayega,
+Tab meri mohabbat ki sachchai mehsoos hogi,
+Us din shayad tu mujhe yaad karega,
+Magar tab tak meri duniya badal chuki hogi.`,
+
+`Humne tere liye duniya se rishta tod diya,
+Tune ek pal mein humara bharosa tod diya,
+Tujhe paane ki zid mein khud ko kho diya,
+Tune jaate-jaate jeene ka hausla tod diya.`,
+
+`Ab kisi se dil lagaane ka mann nahi karta,
+Kisi ke waadon par yakeen karne ka mann nahi karta,
+Ek baar jo toot kar bikhar gaya ho,
+Us dil ko dobara aazmaane ka mann nahi karta.`,
+
+`Tere jaane ka dard toh seh liya humne,
+Har aansu ko palkon mein rakh liya humne,
+Bas ek baat samajh nahi aayi aaj tak,
+Itni aasani se itna Dukh kese jhel liya humne.`,
+
+`Tu mila toh laga zindagi mil gayi,
+Tujhse bichhde toh har khushi kho gayi,
+Teri duniya mein koi aur aa gaya,
+Aur meri duniya wahin tham si gayi.`,
+
+`Woh kehta tha meri jaan ho tum,
+Mere har khwaab ki pehchaan ho tum,
+Aaj uski zubaan par mera zikr tak nahi,
+Kya itni jaldi badal jaate hain insaan?`,
+
+`Teri bewafai ka shor nahi machaya,
+Apne dard ko kisi ko nahi bataya,
+Tu badnaam na ho meri mohabbat mein,
+Isliye tera naam bhi labon par nahi laya.`,
+
+`Ab hum teri raahon mein khade nahi milenge,
+Teri ek aahat par mudkar nahi dekhenge,
+Jis dil ko tune kabhi apna kaha hi nahi,
+Us dil ko tere naam par ab nahi rakhenge.`,
+
+`Tujhe chaha tha, koi sauda nahi kiya,
+Tere har jhooth ka kabhi shikwa nahi kiya,
+Tu khush rahe, bas yahi dua ki humne,
+Apne dard ka kabhi tamasha nahi kiya.`,
+
+`Waqt ke saath tera rang badalta gaya,
+Mera dil tere intezaar mein jalta gaya,
+Main har roz tujhe apna samajhta raha,
+Tu har roz mujhse door nikalta gaya.`,
+
+`Kisi aur ke saath tujhe hanste dekha,
+Apne khwaabon ko pal bhar mein bikharte dekha,
+Jis chehre par kabhi mera naam sajta tha,
+Us chehre par kisi aur ka naam likha dekha,
+Us din dil ne bas itna kaha,
+Jise apna maana tha, use kisi aur ka hote dekha.`,
+
+`Teri yaadon ko dil se nikaal denge,
+Tere har khat ko hawa mein uchhaal denge,
+Ab aur nahi jeeyenge tere intezaar mein,
+Ek din khud ko bhi is dard se sambhaal lenge.`,
+
+`Teri mohabbat ka bharam toot gaya,
+Mera har ek khwaab kahin chhoot gaya,
+Main samajhta raha tu mera hai,
+Magar tera dil kab ka mujhse rooth gaya.`,
+
+`Jab tak zaroorat the hum yaad aate rahe,
+Tere har mushkil waqt mein kaam aate rahe,
+Jab teri zindagi mein khushiyan aa gayin or logo se,
+Hum tere liye bas ek puraani yaad hote rahe.`,
+
+`Ab teri gali se guzarna chhod diya,
+Teri khabar ka intezaar karna chhod diya,
+Pehle har dua mein tera naam hota tha,
+Ab humne tujhe maangna bhi chhod diya.`,
+
+`Tu badla toh humne khud ko samjhaaya,
+Har baar tere jhooth ko sach banaaya,
+Magar jab tune kisi aur ka haath thaama,
+Tab dil ne pehli baar tujhe bewafa paaya.`,
+
+`Meri mohabbat ko tune mazaak bana diya,
+Mere jazbaat ka har raaz mita diya,
+Main toh tujhe apni manzil samajhta raha,
+Tune mujhe raaste mein hi chhod diya.`,
+
+`Tere baad kisi ko apna keh nahi paaye,
+Dil ke darwaaze dobara khol nahi paaye,
+Log kehte hain waqt sab bhula deta hai,
+Hum waqt ke saath bhi tujhe bhula nahi paaye.`,
+
+`Ek tera jaana aur sab kuch badal gaya,
+Mere chehre ka noor jaise dhal gaya,
+Tu toh apni nayi duniya mein khush hai,
+Yahan mera har khwaab aansuon mein pighal gaya.`,
+
+`Jab tujhe meri zaroorat thi,
+Main paas tha,
+Teri har khushi mein mera ehsaas tha.
+Aaj mujhe teri zaroorat hai toh tu nahi,
+Kya bas itna hi humara rishta khaas tha?`,
+
+`Ab na koi sawaal hai na koi jawaab hai,
+Tere naam se juda ek adhoora khwaab hai,
+Tu bewafa tha ya waqt hi badal gaya,
+Mere paas bas yaadon ki ek kitaab hai,
+Us kitaab ka har panna tera zikr karta hai,
+Aur har lafz mujhe tanha kar jaata hai.`,
+
+`Tujhe bhoolne ka faisla toh kar liya hai,
+Dil ko tere intezaar se azaad kar liya hai,
+Ab tu laut bhi aaye toh kya haasil hoga,
+Humne apne dil ko tere liye band kar liya hai.`
+  
 ],
 
 islamic: [
@@ -1760,7 +2325,7 @@ Khuda humse raazi ho kr hume kr lega qabool.
 Fir nikah ke liye mere saamne bithaaya jayega tumko.
 
 15. Meri khushiyon ka thikhaana uss din nhi rehne wala.
-Tumhari dost bhi bolengi chalen dekhen to kon hai 'Aiman' wala.
+Tumhari dost bhi bolengi chalen dekhen to kon hai 'xxman' wala.
 
 16. Qabool h Qabool h Qabool h bol dunga Mai to ek Dum.
 Aap bhi thodi jaldi karna meri jaan Meri Hum Dum.
