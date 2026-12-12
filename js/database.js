@@ -1340,7 +1340,266 @@ to tanhaai bhi ibadat si lagne lagti hai.`,
 bas banda yaqeen ka daaman na chhode.`,
 
 `Duniya se umeed kam rakho,
-Rabb se umeed kabhi kam mat hone do.`
+Rabb se umeed kabhi kam mat hone do.`,
+
+`Allah Par Yaqeen,
+
+Jab duniya ke raaste band nazar aate hain,
+Tab Allah ke darwaze khule nazar aate hain,
+Jo bharosa rakhta hai apne Rab ki rehmat par,
+Uske andhere bhi roshni mein badal jaate hain.`,
+
+`Sajde Ka Sukoon,
+
+Jab dil par gham ka bojh badh jaata hai,
+Sajde mein sar rakhne ko jee chahta hai,
+Duniya se chhupa lete hain apne aansu,
+Magar Allah se har haal keh diya jaata hai.`,
+
+`Ek Dua,
+
+Na daulat ki talab hai, na shohrat ki tamanna,
+Bas mere Rab se hai ek chhoti si iltija,
+Mere dil ko hamesha imaan se roshan rakhna,
+Aur har haal mein apni raza par chalana.`,
+
+`Sabr Ka Phal,
+
+Har mushkil ka ek waqt muqarrar hota hai,
+Har aansu ka Rab ke paas hisaab hota hai,
+Sabr karne wale kabhi mayoos na hona,
+Allah ka faisla behtareen hota hai.`,
+
+`Namaz Ki Aadat,
+
+Din bhar ki uljhanon ko chhod kar dekho,
+Ek baar Rab ke saamne khade hokar dekho,
+Jo sukoon duniya ki daulat na de sake,
+Woh sukoon namaz mein paakar dekho.`,
+
+`Tauba Ka Darwaza,
+
+Gunahon se bhara ho agar daaman tumhara,
+Phir bhi na chhodna Rab ka darwaza,
+Woh bada meherbaan aur bakhshne wala hai,
+Sachchi tauba se badal sakta hai har raasta.`,
+
+`Qur'an Ki Roshni,
+
+Jab dil ko duniya ke shor se thakan ho,
+Qur'an ki tilawat se rooh ko sukoon ho,
+Har lafz mein hidayat ka ek noor mile,
+Aur zindagi ko jeene ka sahi junoon mile.`,
+
+`Maa Ki Dua,
+
+Maa ke labon par jo dua rehti hai,
+Usmein aulaad ki har khushi basi rehti hai,
+Rab se bas itni guzarish hai meri,
+Meri maa par hamesha apni rehmat rakhna.`,
+
+`Tahajjud Ki Raat,
+
+Jab saari duniya neend mein kho jaati hai,
+Ek rooh apne Rab ke saamne jhuk jaati hai,
+Khamosh raat mein jo dua nikalti hai,
+Woh dil ki gehraai se Rab tak jaati hai.`,
+
+`Duniya Aur Aakhirat,
+
+Duniya ki daulat yahin reh jaayegi,
+Har khoobsurat cheez ek din chhoot jaayegi,
+Saath agar kuch aage jaayega humare,
+Toh woh hamare aamaal ki kamaai hogi.`,
+
+`Allah Ki Rehmat,
+
+Apni galtiyon se kabhi mayoos mat hona,
+Rab ki rehmat se kabhi door mat hona,
+Insaan se khata ho jaana fitrat hai,
+Magar tauba se kabhi majboor mat hona.`,
+
+`Mushkil Waqt,
+
+Jab apne bhi saath chhod jaate hain,
+Jab sapne aankhon mein toot jaate hain,
+Tab yaad rakhna apne Rab ko,
+Wahi hai jo har haal mein saath rehta hai.`,
+
+`Imaan Ki Daulat,
+
+Jeb khaali ho toh gham na karna,
+Kismat par har waqt shikwa na karna,
+Jiske seene mein imaan ki daulat ho,
+Woh duniya ka sabse ameer insaan hai.`,
+
+`Dua Ka Asar,
+
+Har dua ka jawab foran nahi milta,
+Har phool har mausam mein nahi khilta,
+Apne Rab se umeed kabhi kam na karna,
+Uske faisle mein koi hikmat hoti hai.`,
+
+`Fajr Ki Subah,
+
+Subah ki pehli azaan jab sunai deti hai,
+Rooh ko ek nayi raah dikhai deti hai,
+Jo uth kar Rab ke saamne jhuk jaata hai,
+Uski subah mein ek alag roshni hoti hai.`,
+
+`Duniya Ka Safar,
+
+Yeh duniya bas chand roz ka thikaana hai,
+Har insaan ko ek din laut kar jaana hai,
+Na nafrat ko dil mein jagah dena,
+Na kisi ka haq kabhi dabana hai.`,
+
+`Dil Ki Safai,
+
+Chehre ki khoobsurati waqt ke saath dhalti hai,
+Dil ki neki har amal mein jhalakti hai,
+Rab ke nazdeek wahi behtar hai,
+Jiski niyyat sachchi aur rooh saaf hoti hai.`,
+
+`Rizq Par Bharosa,
+
+Rizq ki fikr mein apna sukoon na khona,
+Apne Rab ki rehmat se umeed na khona,
+Koshish karte rehna halal raaston par,
+Aur milne wale rizq par shukr ada karna.`,
+
+`Masjid Ka Sukoon,
+
+Masjid ki dehleez par jab kadam rakhta hoon,
+Apne Rab se dil ka har haal kehta hoon,
+Duniya ke sawaalon se thak kar aata hoon,
+Aur sajde mein naya hausla lekar uthta hoon.`,
+
+`Shukr,
+
+Jo mila hai us par shukr ada kar,
+Jo nahi mila us par sabr kar,
+Rab ki rehmat ko kabhi kam na samajh,
+Har haal mein usi par bharosa kar.`,
+
+`Akhirat Ki Tayyari,
+
+Na jaane kab safar mukammal ho jaaye,
+Na jaane kab zindagi ka diya bujh jaaye,
+Aaj hi apne aamaal sanwaar lo,
+Kya pata kal ka din naseeb ho ya na ho.`,
+
+`Dil Ka Zikr,
+
+Lab khamosh hon toh kya gham hai,
+Dil mein Rab ka zikr toh rehne do,
+Har saans ko neki ka zariya bana lo,
+Apni rooh ko imaan se roshan rehne do.`,
+
+`Maafi Maangna,
+
+Apne Rab se maafi maangte rehna,
+Apne aamaal ko sanwaarte rehna,
+Galti ho jaaye toh rukna nahi,
+Tauba ke raaste par chalte rehna.`,
+
+`Walidain Ka Ehtram,
+
+Jinke qadmon mein bachpan guzara hai,
+Jinhone har dard humse chhupaya hai,
+Unke saath narmi se pesh aana,
+Unka ehtram bhi ek khoobsurat neki hai.`,
+
+`Har Haal Mein Alhamdulillah,
+
+Khushi mile toh Alhamdulillah kehna,
+Mushkil aaye toh sabr se rehna,
+Har haal mein Rab ko yaad rakhna,
+Uski rehmat se kabhi mayoos na rehna.`,
+
+`Hidayat Ki Dua,
+
+Ya Allah, mere dil ko seedha raasta dikha,
+Meri soch ko neki ka iraada dikha,
+Jab bhi main bhatakne lagun duniya mein,
+Mujhe apni hidayat ka sahaara dikha.`,
+
+`Insaaniyat,
+
+Sirf ibaadat hi nahi, akhlaaq bhi zaroori hai,
+Kisi ke dard ko samajhna bhi zaroori hai,
+Jo haath dua ke liye uthte hain,
+Un haathon se kisi ki madad bhi zaroori hai.`,
+
+`Khamosh Fariyaad,
+
+Kabhi aansuon ko alfaaz nahi milte,
+Kabhi dil ke zakhmon ko raaz nahi milte,
+Magar Rab toh har khamoshi samajhta hai,
+Uske saamne kisi daleel ki zaroorat nahi hoti.`,
+
+`Halal Mohabbat,
+
+Mohabbat mein bhi haya ka khayaal rakhna,
+Har rishte mein izzat ka sawaal rakhna,
+Jo rishta Rab ki raza ke saath ho,
+Usmein sachchai aur wafa ka kamaal rakhna.`,
+
+`Allah Ki Qudrat,
+
+Kabhi dhoop toh kabhi chhaon deta hai,
+Har mausam mein naya ehsaas deta hai,
+Uski qudrat par gaur toh karo,
+Ek bejaan zameen ko bhi gulzaar kar deta hai.`,
+
+`Neki Ka Raasta,
+
+Neki ka raasta mushkil sahi,
+Magar manzil bahut khoobsurat hai,
+Jo Rab ki raza mein jeena seekh le,
+Uski zindagi mein ek alag barkat hai.`,
+
+`Dil Ka Itminaan,
+
+Na har khushi cheezon se milti hai,
+Na har kami taqdeer se milti hai,
+Kabhi Rab ka zikr karke dekho,
+Dil ko woh rahat milti hai jo kahin aur nahi milti.`,
+
+`Maut Ki Haqeeqat,
+
+Ek din sabhi ko yahan se jaana hai,
+Na mahal saath hoga na zamaana hai,
+Isliye kisi ka dil na dukhana,
+Aakhir Rab ke saamne hisaab dena hai.`,
+
+`Dua Mein Yaad Rakhna,
+
+Agar kisi se mohabbat sachchi ho,
+Toh uske liye dua bhi karna,
+Har mulaqat naseeb mein nahi hoti,
+Magar Rab se uski khairiyat maangna.`,
+
+`Rehmat Ki Umeed,
+
+Main apne gunahon se sharminda hoon,
+Apne Rab ki rehmat ka ummeedvaar hoon,
+Mujhe apni maghfirat se nawaz de Maula,
+Main tere dar ka ek khataakaar hoon.`,
+
+`Zindagi Ka Maqsad,
+
+Sirf kamaana aur kharch karna zindagi nahi,
+Sirf duniya ki khwahish karna bandagi nahi,
+Apne Rab ko raazi karne ki koshish karo,
+Yahi safar ki sabse khoobsurat taiyaari hai.`,
+
+`Aakhri Dua,
+
+Ya Allah, jab meri zindagi ka safar khatam ho,
+Mere labon par tera zikr aur dil mein imaan ho,
+Mere aamaal ko apni rehmat se qubool farma,
+Aur meri aakhirat ko meri duniya se behtar bana.'
   
 ],
 
@@ -1534,7 +1793,197 @@ dilon ke nahi.`,
 use kabhi aam insaan mat samajhna.`,
 
 `Zindagi me sab kuch mil jaaye to bhi kya,
-agar ek sachcha dost saath na ho.`
+agar ek sachcha dost saath na ho.`,
+
+`Dosti sirf saath chalne ka naam nahi hoti,
+Har mod par ek doosre ko samajhne ka naam hoti hai,
+Duniya chahe kitni bhi badal jaaye,
+Sachchi dosti kabhi purani nahi hoti.`,
+
+`Kuch dost zindagi mein tohfe ki tarah milte hain,
+Jo har mushkil mein hausla bankar khilte hain,
+Na rishton ki koi majboori, na matlab ka koi silsila,
+Bas dil se dil tak unke raaste milte hain.`,
+
+`Woh dost hi kya jo khamoshi na samajh paaye,
+Woh saath hi kya jo mushkil mein chhod jaaye,
+Dosti ka rishta lafzon ka mohtaaj nahi,
+Jo bina kahe samajh le, wahi apna kehlaaye.`,
+
+`Na roz milna zaroori, na roz baat honi chahiye,
+Dosti mein bas dil se dil ki mulaqat honi chahiye,
+Faasle chahe hazaaron meel ke kyun na hon,
+Yaari mein wahi pehli si baat honi chahiye.`,
+
+`Kuch log dost bankar dua ban jaate hain,
+Gham ke andheron mein roshni dikha jaate hain,
+Unki ek muskurahat kaafi hoti hai,
+Jo udaas dil ko phir se jeena sikha jaate hain.`,
+
+`Dost woh nahi jo sirf khushi mein yaad aaye,
+Dost woh hai jo aansuon mein bhi saath nibhaye,
+Jab duniya samajhne se inkaar kar de,
+Wahi dost bina sawaal kiye gale lagaye.`,
+
+`Har kisi ko apna kehna aadat nahi meri,
+Har kisi par bharosa karna fitrat nahi meri,
+Magar jo dost dil mein jagah bana le,
+Usse bhool jaana meri taqat nahi meri.`,
+
+`Yaari mein hisaab kabhi rakha nahi karte,
+Apno se faaslon ka shikwa nahi karte,
+Dosti agar sachche dil se ki ho,
+Toh waqt ke saath rishte kamzor nahi karte.`,
+
+`Kabhi hansakar, kabhi samjha kar,
+Kabhi daant kar, kabhi mana kar,
+Jo har haal mein saath khada rahe,
+Wahi dost hota hai apna ban kar.`,
+
+`Dosti ki kitaab mein ek hi usool likha hai,
+Dil saaf ho toh har rishta khoobsurat dikha hai,
+Warna chehre toh roz mil jaate hain,
+Sachcha dost naseeb se hi mila hai.`,
+
+`Zindagi ke safar mein kuch naam khaas hote hain,
+Jo door rehkar bhi dil ke paas hote hain,
+Unse milne ka waqt chahe kam mile,
+Magar unke ehsaas hamesha saath hote hain.`,
+
+`Dost ki galti par parda bhi karte hain,
+Zaroorat pade toh use aaina bhi dikhate hain,
+Sachchi yaari sirf tareef nahi karti,
+Kabhi galat raaste se wapas bhi laate hain.`,
+
+`Na daulat se, na rutbe se pehchaan hoti hai,
+Dosti toh bas dil ke imaan se pehchaan hoti hai,
+Jo bure waqt mein bhi saath na chhode,
+Uski yaari sabse badi shaan hoti hai.`,
+
+`Kuch yaadein chai ki chuskiyon mein basi hain,
+Kuch baatein purani galiyon mein basi hain,
+Waqt ne sabko apni raahon par kar diya,
+Magar dosti ab bhi unhi lamhon mein basi hai.`,
+
+`Dost ke bina mehfil adhoori lagti hai,
+Uski hansi bhi zaroori lagti hai,
+Hazaar log hon aas-paas mere,
+Phir bhi uski kami poori nahi lagti hai.`,
+
+`Har raaz ko alfaaz dena zaroori nahi,
+Har dard ka izhaar karna zaroori nahi,
+Kuch dost nazron se haal jaan lete hain,
+Unke saamne kuch kehna zaroori nahi.`,
+
+`Dosti mein na koi chhota, na bada hota hai,
+Yahan har dil ek doosre ka sahara hota hai,
+Jo apne dost ki izzat sambhaal kar rakhe,
+Wahi yaari ke laayak hota hai.`,
+
+`Woh bachpan ke din bhi kya kamaal the,
+Na fikr thi kal ki, na sawaal the,
+Bas dost, kuch sapne aur lambi si baatein,
+Chhoti si duniya mein hum kitne khushhaal the.`,
+
+`Dost se narazgi bhi apnapan hoti hai,
+Uski daant mein bhi ek ulfat hoti hai,
+Jo har baat par rishta tod de,
+Usse zyada zaroori dosti mein samajh hoti hai.`,
+
+`Akele chalna bhi seekh liya humne,
+Har dard ko sehna bhi seekh liya humne,
+Magar kuch dost aise mile zindagi mein,
+Jinke saath phir se hansna seekh liya humne.`,
+
+`Yaari ka rang kabhi feeka nahi padta,
+Sachcha rishta waqt se kabhi nahi darta,
+Duniya chahe jitni bhi door kar de,
+Apna dost dil se kabhi juda nahi hota.`,
+
+`Jo meri khamoshi mein bhi awaaz sun le,
+Meri udaasi mein chhupi baat chun le,
+Aise dost har kisi ko nahi milte,
+Jo bina kahe dil ka haal jaan le.`,
+
+`Dost ki khushi mein khush hona seekho,
+Uske gham ko apna samajhna seekho,
+Dosti sirf saath tasveerein banwana nahi,
+Ek doosre ke liye waqt nikaalna seekho.`,
+
+`Kabhi bekaar ki baaton par hansna,
+Kabhi bina wajah ek doosre se ladna,
+Phir kuch pal mein sab bhool jaana,
+Yahi toh hota hai dosti ka asli fasana.`,
+
+`Na har din mulaqat ki talab rakhte hain,
+Na har baat mein apni shikayat rakhte hain,
+Bas itna sa yakeen kaafi hai,
+Hum ek doosre ke dil mein jagah rakhte hain.`,
+
+`Jo dost tumhari kamzori ko tamasha na banaye,
+Tumhari majboori ko kabhi saza na banaye,
+Tum gir jao toh haath badhakar uthaaye,
+Aisa dost zindagi mein kabhi khona nahi chahiye.`,
+
+`Kuch rishte khoon se nahi, yaqeen se bante hain,
+Kuch apne milkar bhi ajnabi se lagte hain,
+Aur kuch dost itne kareeb ho jaate hain,
+Ki woh bina khoon ke bhi apne lagte hain.`,
+
+`Waqt badla toh sabke andaaz badal gaye,
+Kuch chehre mile aur kuch raaste nikal gaye,
+Magar jo dost dil se juda raha,
+Uske liye humare jazbaat kabhi nahi badle.`,
+
+`Dosti mein jeetna ya haarna kya,
+Ek doosre se aage nikalna kya,
+Jab saath hi manzil ban jaaye,
+Toh phir raaston ka darna kya.`,
+
+`Mere bure dinon ka gawah hai mera dost,
+Meri bekaar baaton ka raaz hai mera dost,
+Duniya mujhe samjhe ya na samjhe,
+Mujhe mujhse behtar jaanta hai mera dost.`,
+
+`Dosti ka rishta bada anmol hota hai,
+Ismein har lamha apna sa lagta hai,
+Jahan bharose ki buniyad mazboot ho,
+Wahan har faasla chhota lagta hai.`,
+
+`Kabhi jeb khaali thi, magar dil ameer tha,
+Doston ke saath har lamha haseen tha,
+Aaj sab kuch hai zindagi mein,
+Magar woh be-fikri wala waqt kahin nahi.`,
+
+`Dost woh jo tumhe khud se mila de,
+Tumhare andar ka hausla jaga de,
+Jab tum apni nazron mein girne lago,
+Woh tumhe tumhari keemat bata de.`,
+
+`Na dosti ko lafzon mein tolna chahiye,
+Na apno ko har baat par aazmana chahiye,
+Jo rishta dil se bana ho,
+Use dil se hi nibhana chahiye.`,
+
+`Mushkil waqt mein jo kandha ban jaaye,
+Bheed mein bhi jo apna nazar aaye,
+Aise dost ki qadar karna,
+Kyunki har kisi ko aisa saathi nahi mil paaye.`,
+
+`Humari yaari ka koi mausam nahi,
+Is rishte ka koi mausam-e-khiza nahi,
+Chahe saal guzar jaayein mulaqat ke bina,
+Dilon mein dosti ka kabhi patjhad nahi.`,
+
+`Dost ke saath guzra har pal yaad rahega,
+Uska har andaaz dil ke paas rahega,
+Zindagi chahe jis mod par le jaaye,
+Yaari ka yeh rishta hamesha khaas rahega.`,
+
+`Agar kabhi zindagi mein tanha reh jaaun,
+Apni hi sochon mein kahin kho jaaun,
+Toh bas ek baar awaaz laga dena dost,
+Main phir se muskurane chala aaunga.`
 
 ],
 
