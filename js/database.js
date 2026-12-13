@@ -1599,7 +1599,7 @@ Yahi safar ki sabse khoobsurat taiyaari hai.`,
 Ya Allah, jab meri zindagi ka safar khatam ho,
 Mere labon par tera zikr aur dil mein imaan ho,
 Mere aamaal ko apni rehmat se qubool farma,
-Aur meri aakhirat ko meri duniya se behtar bana.'
+Aur meri aakhirat ko meri duniya se behtar bana.`
   
 ],
 
