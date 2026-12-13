@@ -2173,7 +2173,124 @@ chahe jagah chhoti hi kyon na ho.`,
 aur jo dil me utar jaaye use bhoolna.`,
 
 `Zindagi har roz kuch naya sikhaati hai,
-bas hum aksar dard ke baad samajhte hain.`
+bas hum aksar dard ke baad samajhte hain.`,
+
+`Khamoshiyon mein bhi tera zikr karte hain,
+Hum apni har dua mein tujhe fikr karte hain.`,
+
+`Kuch log milkar bhi kahani nahi bante,
+Aur kuch bichhad kar bhi purani nahi hote.`,
+
+`Dil ko samjha liya hai tere bina jeene ke liye,
+Magar aankhein aaj bhi wajah dhoondhti hain rone ke liye.`,
+
+`Har muskurata chehra khushhaal nahi hota,
+Har khamosh insaan behaal nahi hota.`,
+
+`Waqt ne chehre hi nahi, kirdaar bhi dikha diye,
+Jinhe apna samjha tha, unhone hi faasle bana diye.`,
+
+`Teri yaadon ka bhi apna hi dastoor hai,
+Jab bhulana chaahun, tabhi dil ke sabse kareeb hai.`,
+
+`Mohabbat mein jeetne ka hunar nahi aaya,
+Jise chaha, use kabhi apna keh nahi paaya.`,
+
+`Kuch dard alfaazon mein bayaan nahi hote,
+Jo dil par guzarti hai, woh sabko kahaan samajh aate.`,
+
+`Dosti ka haq har koi ada nahi karta,
+Jo dil se nibhaaye, woh har kisi ko mila nahi karta.`,
+
+`Apni khushi ka raaz har kisi ko bataya nahi karte,
+Kuch khwaab hote hain jinhe duniya ko dikhaya nahi karte.`,
+
+`Tere hone se hi mehfil mein roshni si rehti hai,
+Tu paas na ho toh har khushi adhoori si rehti hai.`,
+
+`Humne waqt ke saath khud ko badalna seekh liya,
+Ab har shakhs ko dil mein jagah dena chhod diya.`,
+
+`Duaon mein asar ho toh raaste khul jaate hain,
+Jise Rab chahe, uske naseeb badal jaate hain.`,
+
+`Kisi ko paane ki zid mein khud ko khona mat,
+Mohabbat karna, magar apni pehchaan khona mat.`,
+
+`Jo tumhari khamoshi ka matlab samajh jaaye,
+Wahi shakhs tumhare dil ke kareeb kehlaaye.`,
+
+`Aankhon mein khwaab aur dil mein yaqeen rakho,
+Halaat jaise bhi hon, Rab par umeed rakho.`,
+
+`Humne rishton ko dil se sambhaal kar rakha,
+Logon ne zaroorat ke hisaab se yaad kar rakha.`,
+
+`Tanhai se ab koi shikayat nahi rahi,
+Jhoothe saath se behtar hai khud se dosti.`,
+
+`Har baar girkar bhi sambhal jaate hain,
+Hum apne hauslon se manzil banaate hain.`,
+
+`Kuch mulaqatein umr bhar yaad reh jaati hain,
+Kuch baatein khatam hokar bhi dil mein reh jaati hain.`,
+
+`Na shikayat hai kisi se, na koi sawaal baaki hai,
+Bas dil mein kuch yaadein aur aankhon mein malaal baaki hai.`,
+
+`Jo milna hoga, woh raasta dhoondh lega,
+Jo apna hoga, woh waqt mein bhi saath dega.`,
+
+`Chehre par muskaan rakhna aasaan nahi hota,
+Har hansne wale ke dil mein armaan nahi hota.`,
+
+`Teri ek muskurahat par dil haar baithe,
+Hum apni hi mohabbat se ikraar kar baithe.`,
+
+`Zindagi ne ek baat toh achchhi sikha di,
+Har kareeb insaan apna nahi hota, ye samjha di.`,
+
+`Sabr kar, har raat ki subah zaroor hoti hai,
+Rab ke faislon mein koi na koi behtari zaroor hoti hai.`,
+
+`Humari saadgi ko kamzori samajh baithe,
+Kuch log apni hi nazron mein bade ban baithe.`,
+
+`Dil se utarne walon ko awaaz nahi dete,
+Hum bichhadne walon ko baar-baar saath nahi dete.`,
+
+`Kisi ki yaad mein khud ko barbaad mat karna,
+Jo tumhara ho hi nahi, uska intezaar mat karna.`,
+
+`Kuch rishte naam ke mohtaaj nahi hote,
+Dil se jude log kabhi anjaan nahi hote.`,
+
+`Mujhe shohrat nahi, bas sukoon chahiye,
+Mere apno ke chehron par muskaan chahiye.`,
+
+`Har khwaab ko manzil mil jaaye zaroori toh nahi,
+Har apna shakhs umr bhar saath rahe zaroori toh nahi.`,
+
+`Teri yaadon se rishta aaj bhi gehra hai,
+Bas ab zikr kam hai, magar ehsaas wahi thehra hai.`,
+
+`Jo waqt par kaam aaye, wahi apna hota hai,
+Warna apnapan toh har koi jataata hota hai.`,
+
+`Apni qeemat unse mat poochhna jo samajh na sake,
+Heere ki pehchaan har kisi ke bas ki baat nahi.`,
+
+`Humne har haal mein shukr ada karna seekha hai,
+Gham ke saaye mein bhi muskurana seekha hai.`,
+
+`Kuch khwaahishein dil mein hi achchhi lagti hain,
+Har baat haqeeqat ban jaaye, zaroori nahi hoti.`,
+
+`Naam mera yaad rahe ya na rahe, koi gham nahi,
+Bas mere alfaaz kisi ke dil ko chhoo jaayein, itna kaafi hai.
+
+— ✍️ Zaman
+Alfaaz By Zaman — Har Lamha, Har Ehsaas...`
 
 ],
 
