@@ -5,7 +5,7 @@
 // ==========================================
 
 const CACHE_NAME =
-    "alfaaz-by-zaman-v21";
+    "alfaaz-by-zaman-v22";
 
 
 const FILES_TO_CACHE = [
